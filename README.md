@@ -1,4 +1,4 @@
-# Cartes hors ligne, France voisine
+# Cartes hors ligne, France voisine et Guadeloupe
 
 Cartes et réseaux de chemins par département, lus par une application personnelle de course à pied, trail et vélo.
 
